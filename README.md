@@ -1,41 +1,36 @@
 
-
 <div align="center">
 
-# Raghul M.
+<h1>Raghul M.</h1>
 
-Computer Science Undergraduate · FYKERN
+Computer Science Undergraduate · <b>FYKERN</b>
 
-<img src="./fykern-banner.svg" width="620" alt="Currently exploring technology" />
+<img src="./fykern-banner.svg" width="680" alt="Learning and exploring technology" />
 
 </div>
 
 ---
 
-
----
-
 ### Hey there 👋
 
-I'm Raghul, a Computer Science and Engineering undergraduate from Chennai, India.
+I'm **Raghul**, also known as **FYKERN**, a Computer Science and Engineering undergraduate based in Chennai, India.
 
-I'm interested in Data Science, Data Engineering and AI/ML. Currently, I'm strengthening my Python programming and problem-solving skills.
+I'm currently exploring **Data Science, Data Engineering and AI/ML** while strengthening my programming fundamentals, primarily in Python.
 
-Outside of coding, I enjoy experimenting with Linux, ricing desktops, exploring open-source software and discovering new technologies.
+Outside of coding, I enjoy ricing Linux desktops, experimenting with open-source tools and discovering new technologies.
 
-This is where I share my projects, experiments and everything I learn along the way.
+This profile is a collection of my projects, experiments and things I learn along the way.
 
 ---
 
 ### Tools & Tech
 
-- Python — currently my primary language
-- C, Java — programming fundamentals
-- HTML, CSS
-- Git, GitHub
-- Linux , Arch linux  
-- Interested and exploring in Linux ricing
-- Vercel — exploring deployment
+- **Python** — primary learning language
+- **C, Java** — programming fundamentals
+- **HTML, CSS** — web fundamentals
+- **Git, GitHub** — version control
+- **Linux, Arch Linux** — development environment
+- **Vercel** — exploring deployment
 
 ---
 
@@ -43,7 +38,15 @@ This is where I share my projects, experiments and everything I learn along the 
 
 - 🐧 Linux enthusiast and desktop ricer
 - 📊 Curious about data and intelligent systems
-- 🧠 Exploring AI and Machine Learning
-- ⚛️ Interested in emerging technologies
-- 🛠️ Enjoy experimenting with software and tools
+- ⚛️ Interested in quantum computing
+- 🎧 Audio and IEM enthusiast
+- 🛠️ Enjoy experimenting with technology
 - 🌱 Always learning something new
+
+---
+
+<div align="center">
+
+<sub><i>Curiosity over comfort. Progress over perfection.</i></sub>
+
+</div>

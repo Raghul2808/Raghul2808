@@ -1,72 +1,44 @@
+
 <div align="center">
 
-# R A G H U L
-### 「 FYKERN 」
+# Raghul M.
 
-Computer Science & Engineering Undergraduate
+`Computer Science Undergraduate` · `FYKERN`
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&pause=1500&color=1793D1&center=true&vCenter=true&width=600&lines=Exploring+Data+Science;Exploring+Data+Engineering;Exploring+AI+Engineering;Python+%26+Linux+Enthusiast" alt="Typing SVG" />
-
-*Driven by curiosity. Learning through building.*
+<img src="./fykern-banner.svg" width="680" alt="Currently learning and exploring technology" />
 
 </div>
 
 ---
 
-## Hey there 👋
+### Hey there 👋
 
-I'm **Raghul**, a Computer Science and Engineering undergraduate from Chennai, India.
+I'm Raghul, a Computer Science and Engineering undergraduate from Chennai, India.
 
-I'm currently exploring **Data Science**, **Data Engineering**, and **AI Engineering** while strengthening my fundamentals in programming and software development.
+I'm interested in Data Science, Data Engineering and AI/ML. Currently, I'm strengthening my Python programming and problem-solving skills.
 
-Right now, I'm mainly focused on improving my **Python**, problem-solving, and practical development skills step by step.
+Outside of coding, I enjoy experimenting with Linux, ricing desktops, exploring open-source software and discovering new technologies.
 
-This GitHub profile is where I’ll be sharing my learning journey, academic work, experiments, and projects I build along the way.
-
----
-
-## Tools & Tech
-
-- **Programming:** Python, C, Java  
-- **Web:** HTML, CSS  
-- **Version Control:** Git, GitHub  
-- **Environment:** Linux, Arch Linux  
-- **Deployment:** Vercel  
-- **Currently Learning:** Problem Solving, DSA, Development Workflow  
+This is where I share my projects, experiments and everything I learn along the way.
 
 ---
 
-## A Bit About Me
+### Tools & Tech
 
-- 🎓 Computer Science student
-- 🐧 Interested in Linux and open-source tools
-- 📊 Curious about data, systems, and how technology works
-- 🚀 Exploring Data Science, Data Engineering, and AI
-- 🛠 Learning by building projects and experimenting
-- 🌱 Currently improving consistency, fundamentals, and practical skills
-
----
-
-## Current Focus
-
-- Strengthening Python
-- Improving problem-solving
-- Building better GitHub projects
-- Learning more about data-related technologies
-- Developing a stronger technical foundation
+- Python — currently my primary language
+- C, Java — programming fundamentals
+- HTML, CSS
+- Git, GitHub
+- Linux, Arch Linux
+- Vercel — exploring deployment
 
 ---
 
-## Projects
+### A Bit About Me
 
-- **EntroQ** – a project exploring quantum-inspired password generation
-- **Academic mini projects** and semester-based work
-- More projects coming soon
-
----
-
-<div align="center">
-
-### Learn. Build. Improve.
-
-</div>
+- 🐧 Linux enthusiast and desktop ricer
+- 📊 Curious about data and intelligent systems
+- 🧠 Exploring AI and Machine Learning
+- ⚛️ Interested in emerging technologies
+- 🛠️ Enjoy experimenting with software and tools
+- 🌱 Always learning something new

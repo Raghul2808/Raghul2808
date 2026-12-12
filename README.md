@@ -39,7 +39,6 @@ This profile is a collection of my projects, experiments and things I learn alon
 - 🐧 Linux enthusiast and desktop ricer
 - 📊 Curious about data and intelligent systems
 - ⚛️ Interested in quantum computing
-- 🎧 Audio and IEM enthusiast
 - 🛠️ Enjoy experimenting with technology
 - 🌱 Always learning something new
 

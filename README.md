@@ -1,11 +1,17 @@
 
+
 <div align="center">
 
-  <h1>Raghul M.</h1>
+# Raghul M.
 
-  <img src="./fykern-banner.svg" alt="Currently exploring technology" />
+Computer Science Undergraduate · FYKERN
+
+<img src="./fykern-banner.svg" width="620" alt="Currently exploring technology" />
 
 </div>
+
+---
+
 
 ---
 

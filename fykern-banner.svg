@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="36" viewBox="0 0 680 36" role="img" aria-label="Learning Python, Linux, data science, data engineering, AI and machine learning">
+<style>@media (prefers-reduced-motion: reduce) { .rotating { display: none; } .fallback { display: block; } } @media not (prefers-reduced-motion: reduce) { .fallback { display: none; } }</style>
+<g font-family="JetBrains Mono, Fira Code, ui-monospace, monospace" font-size="17" font-weight="500" fill="#a5b4fc" text-anchor="middle">
+<text class="fallback" x="340" y="23" display="none">Learning, building &amp; exploring technology</text>
+<text class="rotating" x="340" y="23" opacity="0">Learning Python development<animate attributeName="opacity" dur="21s" repeatCount="indefinite" values="0;1;1;0;0" keyTimes="0.00000000;0.02142857;0.12142857;0.14285714;1.00000000" /></text>
+<text class="rotating" x="340" y="23" opacity="0">Linux ricing &amp; customization<animate attributeName="opacity" dur="21s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0.00000000;0.14285714;0.16428571;0.26428571;0.28571429;1.00000000" /></text>
+<text class="rotating" x="340" y="23" opacity="0">Interested in data science<animate attributeName="opacity" dur="21s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0.00000000;0.28571429;0.30714286;0.40714286;0.42857143;1.00000000" /></text>
+<text class="rotating" x="340" y="23" opacity="0">Exploring data engineering<animate attributeName="opacity" dur="21s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0.00000000;0.42857143;0.45000000;0.55000000;0.57142857;1.00000000" /></text>
+<text class="rotating" x="340" y="23" opacity="0">Discovering AI &amp; machine learning<animate attributeName="opacity" dur="21s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0.00000000;0.57142857;0.59285714;0.69285714;0.71428571;1.00000000" /></text>
+<text class="rotating" x="340" y="23" opacity="0">Open-source enthusiast<animate attributeName="opacity" dur="21s" repeatCount="indefinite" values="0;0;1;1;0;0" keyTimes="0.00000000;0.71428571;0.73571429;0.83571429;0.85714286;1.00000000" /></text>
+<text class="rotating" x="340" y="23" opacity="0">Always learning something new<animate attributeName="opacity" dur="21s" repeatCount="indefinite" values="0;0;1;1;0" keyTimes="0.00000000;0.85714286;0.87857143;0.97857143;1.00000000" /></text>
+</g>
+</svg>

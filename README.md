@@ -1,11 +1,9 @@
 
 <div align="center">
 
-# Raghul M.
+  <h1>Raghul M.</h1>
 
-`Computer Science Undergraduate` · `FYKERN`
-
-<img src="./fykern-banner.svg" width="680" alt="Currently learning and exploring technology" />
+  <img src="./fykern-banner.svg" alt="Currently exploring technology" />
 
 </div>
 

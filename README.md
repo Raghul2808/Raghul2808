@@ -29,7 +29,8 @@ This is where I share my projects, experiments and everything I learn along the 
 - C, Java — programming fundamentals
 - HTML, CSS
 - Git, GitHub
-- Linux, Arch Linux
+- Linux - arch , fedora , ubuntu (hyprland , debian, gnome , niri , plasma kde)
+- Interested and exploring in Linux ricing
 - Vercel — exploring deployment
 
 ---

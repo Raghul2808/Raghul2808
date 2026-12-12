@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<h1>Raghul M.</h1>
+<h1>Raghul M</h1>
 
 Computer Science Undergraduate · <b>FYKERN</b>
 
